@@ -18,7 +18,7 @@ Repositório para armazenar resumos sobre git e git hub do curso versionamento d
 
 \## Resumos das aulas
 
-| Aulas | resumos |
+| Aulas | resumo |
 
 |------|---------|
 
